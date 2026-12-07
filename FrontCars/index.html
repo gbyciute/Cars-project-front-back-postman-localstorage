@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARS</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>CARS</h1>
+
+        <nav aria-label="Pagrindinė navigacija">
+            <button type="button" id="allBtn">Visi automobiliai</button>
+            <button type="button" id="favoritesBtn">Mėgstamiausi</button>
+            <button type="button" id="addBtn">Pridėti automobilį</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="formSection" hidden>
+            <h2 id="formTitle">Pridėti automobilį</h2>
+
+            <form id="carForm">
+                <label>Gamintojas <input name="manufacturer" required></label>
+                <label>Modelis <input name="model" required></label>
+                <label>Metai <input name="year" type="number" min="1" step="1" required></label>
+                <label>Kėbulo tipas <input name="bodyType" required></label>
+                <label>Kuro tipas <input name="fuelType" required></label>
+                <label>Pavarų dėžė <input name="transmission" required></label>
+                <label>Kaina (€) <input name="price" type="number" min="0" step="0.01" required></label>
+                <label>Nuotraukos adresas <input name="imageURL" type="url" required></label>
+
+                <div class="actions">
+                    <button type="submit" id="saveBtn">Patvirtinti</button>
+                    <button type="button" id="cancelBtn">Atšaukti</button>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2 id="catalogTitle">Visi automobiliai</h2>
+            <p id="statusMessage" role="status"></p>
+            <div id="carsList" class="cars-grid"></div>
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
